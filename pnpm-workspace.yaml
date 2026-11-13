@@ -3,3 +3,5 @@ allowBuilds:
   esbuild: true
   lmdb: false
   msgpackr-extract: false
+minimumReleaseAgeExclude:
+  - '@keycloakify/angular@22.1.1'
