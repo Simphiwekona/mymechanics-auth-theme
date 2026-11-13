@@ -11,7 +11,7 @@ This starter is based on Angular with ESBuild. There is also [a Vite based start
 ```bash
 git clone https://github.com/kathari00/keycloakify-starter-angular
 cd keycloakify-starter-angular
-yarn install # Or use an other package manager, just be sure to delete the yarn.lock if you use another package manager.
+pnpm install # Or use another package manager, just be sure to delete the pnpm-lock.yaml if you use another package manager.
 ```
 
 # Testing the theme locally

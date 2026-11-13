@@ -39,9 +39,11 @@
         "@analogjs/storybook-angular": "^2.5.0",
         "@analogjs/vite-plugin-angular": "^2.5.0",
         "@angular-devkit/build-angular": "^21.2.10",
+        "@angular/animations": "21.2.12",
         "@angular/build": "^21.2.10",
         "@angular/cli": "21.2.10",
         "@angular/compiler-cli": "21.2.12",
+        "@eslint/js": "^10.0.1",
         "@storybook/angular": "^10.3.6",
         "@types/node": "^24.1.0",
         "@typescript-eslint/types": "^8.59.2",
@@ -57,6 +59,7 @@
         "zone.js": "^0.16.2"
     },
     "engines": {
-        "node": "^24.0.0"
-    }
+        "node": ">=24.0.0"
+    },
+    "packageManager": "pnpm@12.18.0"
 }
