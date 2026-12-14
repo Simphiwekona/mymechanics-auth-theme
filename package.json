@@ -16,7 +16,8 @@
     },
     "keycloakify": {
         "accountThemeImplementation": "none",
-        "projectBuildDirPath": "dist"
+        "projectBuildDirPath": "dist",
+        "keycloakifyBuildDirPath": "build_keycloak"
     },
     "keywords": [
         "angular",

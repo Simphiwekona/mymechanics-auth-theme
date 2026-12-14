@@ -1,0 +1,39 @@
+:host { display: block; width: 100%; }
+.car-stage {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  isolation: isolate;
+  aspect-ratio: 3 / 2;
+  background: #060b14;
+}
+.car-stage img, .car-stage svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+.car-stage svg { pointer-events: none; }
+.car-stage::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 16%;
+  background: linear-gradient(transparent, #0c121d);
+  pointer-events: none;
+}
+.headlights, .hazards { opacity: 0; }
+.headlights { transition: opacity 240ms ease; }
+.car-stage[data-state="on"] .headlights { opacity: 1; }
+.car-stage[data-state="auth"] .hazards {
+  animation: blink 920ms step-end infinite;
+}
+@keyframes blink {
+  0% { opacity: 1; }
+  48% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .car-stage[data-state="auth"] .hazards { animation: none; opacity: 1; }
+  .headlights { transition: none; }
+}

@@ -1,0 +1,210 @@
+/* MyMechanics login only. Keep Keycloak defaults for every other page. */
+html:has(.mm-login-panel),
+body:has(.mm-login-panel) {
+    background: radial-gradient(ellipse at top, #121e31, #060910 65%) fixed !important;
+    color: #eff4fc;
+    color-scheme: dark;
+    font: 15px/1.5 system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+}
+body:has(.mm-login-panel) .login-pf-page {
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 20px 12px;
+    box-sizing: border-box;
+    background: transparent;
+}
+/* Replace the default realm banner with the brand inside the card. */
+body:has(.mm-login-panel) #kc-header { display: none; }
+body:has(.mm-login-panel) .card-pf {
+    box-sizing: border-box;
+    width: min(100%, 510px);
+    max-width: 510px;
+    min-width: 0;
+    margin: 0 auto;
+    padding: 0;
+    border: 1px solid #27364b;
+    border-radius: 24px;
+    background: #0c121d;
+    color: #eff4fc;
+    box-shadow: 0 24px 80px #0008;
+}
+body:has(.mm-login-panel) .login-pf-header {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 22px 24px 12px;
+}
+body:has(.mm-login-panel) #kc-page-title {
+    color: #eff4fc;
+    font: inherit;
+    margin: 0;
+    text-align: center;
+}
+.mm-brand {
+    display: block;
+    font-size: 19px;
+    font-weight: 750;
+    letter-spacing: .15em;
+}
+body:has(.mm-login-panel) #kc-locale {
+    position: relative;
+    top: auto;
+    right: auto;
+    margin: 0 0 12px;
+}
+body:has(.mm-login-panel) #kc-locale a { color: #b2c0d5; }
+body:has(.mm-login-panel) #kc-locale ul { background: #121c2c; border-color: #304058; }
+body:has(.mm-login-panel) #kc-content,
+body:has(.mm-login-panel) #kc-content-wrapper { margin: 0; padding: 0; }
+.mm-login-panel { display: block; width: 100%; }
+.mm-panel-content { padding: 0 clamp(18px, 6vw, 36px) 24px; }
+.mm-login-heading {
+    margin: 0 0 18px;
+    font-size: clamp(23px, 5vw, 28px);
+    line-height: 1.2;
+    letter-spacing: -.035em;
+    font-weight: 650;
+    color: #eff4fc;
+}
+.mm-login-panel #kc-form-login { display: grid; gap: 14px; margin: 0; }
+.mm-login-panel #kc-form-login .form-group { margin: 0; }
+.mm-login-panel #kc-form-login label { color: #c7d3e4; font-size: 13px; font-weight: 500; }
+.mm-login-panel #username,
+.mm-login-panel #password {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    min-height: 46px;
+    padding: 9px 13px;
+    border: 1px solid #304058;
+    border-radius: 10px;
+    color: #eff4fc;
+    background: #070d17;
+    font: inherit;
+    font-size: 16px;
+    box-shadow: none;
+}
+.mm-login-panel #kc-form-login input::placeholder { color: #8898af; }
+.mm-login-panel #kc-form-login :is(button, input, a):focus-visible {
+    outline: 2px solid #a3ccff;
+    outline-offset: 2px;
+}
+.mm-login-panel kc-password-wrapper { display: block; }
+.mm-login-panel kc-password-wrapper :is(button, .pf-c-button, .pf-v5-c-button) {
+    min-height: 46px;
+    background: #121c2c;
+    border: 1px solid #304058;
+    color: #eff4fc;
+    border-radius: 0 10px 10px 0;
+}
+.mm-login-panel kc-password-wrapper .pf-c-input-group,
+.mm-login-panel kc-password-wrapper .pf-v5-c-input-group,
+.mm-login-panel kc-password-wrapper .input-group { display: flex; align-items: stretch; }
+.mm-login-panel kc-password-wrapper .pf-c-input-group #password,
+.mm-login-panel kc-password-wrapper .pf-v5-c-input-group #password,
+.mm-login-panel kc-password-wrapper .input-group #password { flex: 1; border-radius: 10px 0 0 10px; }
+.mm-login-panel #kc-form-options .checkbox { margin: 0; }
+.mm-login-panel #rememberMe { accent-color: #a9cdff; }
+.mm-login-panel #kc-login {
+    width: 100%;
+    min-height: 46px;
+    margin: 3px 0 0;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 10px;
+    background: #a9cdff;
+    color: #0b192e;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: none;
+}
+.mm-login-panel #kc-login:disabled { background: #253b58; color: #e4efff; cursor: wait; }
+.mm-login-panel #input-error { display: block; margin-top: 5px; color: #ffabab; }
+.mm-login-panel input[aria-invalid="true"] { border-color: #ffabab !important; }
+.mm-login-panel a, body:has(.mm-login-panel) #kc-registration a { color: #a9cdff; }
+.mm-status { margin: 6px 0 0; color: #b2c0d5; font-size: 13px; }
+.mm-status:empty { display: none; }
+body:has(.mm-login-panel) #kc-info-wrapper {
+    background: #0c121d;
+    color: #b2c0d5;
+    margin: 0;
+    padding: 18px 24px;
+    border-radius: 0 0 24px 24px;
+    border-top: 1px solid #27364b;
+}
+body:has(.mm-login-panel) #kc-info { margin: 0; }
+body:has(.mm-login-panel) #kc-social-providers { padding: 0 24px 20px; color: #eff4fc; }
+body:has(.mm-login-panel) #kc-social-providers a { color: #a9cdff; background: #121c2c; border-color: #304058; }
+body:has(.mm-login-panel) #kc-content-wrapper > .alert { margin: 0 24px 12px; }
+@media (max-width: 480px) {
+    body:has(.mm-login-panel) .login-pf-page { padding: 12px; }
+    body:has(.mm-login-panel) .card-pf { border-radius: 18px; }
+    .mm-brand { font-size: 17px; }
+    .mm-panel-content { padding-bottom: 20px; }
+}
+
+/* Password wrapper */
+#kc-form-login kc-password-wrapper {
+    display: block;
+    border: 1px solid #304058 !important;
+    border-radius: 10px !important;
+    background: #070d17 !important;
+    overflow: hidden;
+}
+
+/* Keycloak input group */
+#kc-form-login kc-password-wrapper .pf-c-input-group,
+#kc-form-login kc-password-wrapper .pf-v5-c-input-group {
+    display: flex;
+    background: #070d17 !important;
+    border: none !important;
+}
+
+/* Password input */
+#kc-form-login #password {
+    flex: 1;
+    min-width: 0;
+    min-height: 44px;
+    background: #070d17 !important;
+    color: #eff4fc !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+/* Password visibility button */
+#kc-form-login kc-password-wrapper button {
+    min-width: 46px;
+    background: #070d17 !important;
+    color: #8898af !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+#kc-form-login kc-password-wrapper button:hover {
+    color: #a9cdff !important;
+}
+
+/* Unified focus border */
+#kc-form-login kc-password-wrapper:focus-within {
+    border-color: #a3ccff !important;
+    box-shadow: 0 0 0 2px #a3ccff30;
+}
+
+/* Invalid credentials */
+#kc-form-login kc-password-wrapper:has(
+    input[aria-invalid="true"]
+) {
+    border-color: #ffabab !important;
+}
+
+/* Remove Edge's duplicate visibility icon */
+#password::-ms-reveal {
+    display: none;
+}

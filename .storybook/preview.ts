@@ -1,4 +1,5 @@
-import { type Preview } from '@analogjs/storybook-angular';
+import { type Preview } from "@analogjs/storybook-angular";
+import "../src/styles.css";
 
 /** import here your global style if needed
  *
@@ -7,14 +8,14 @@ import { type Preview } from '@analogjs/storybook-angular';
  */
 
 const preview: Preview = {
-    parameters: {
-        controls: {
-            matchers: {
-                color: /(background|color)$/i,
-                date: /Date$/i
-            }
-        }
-    }
+  parameters: {
+    controls: {
+      matchers: {
+        color: /(background|color)$/i,
+        date: /Date$/i,
+      },
+    },
+  },
 };
 
 export default preview;

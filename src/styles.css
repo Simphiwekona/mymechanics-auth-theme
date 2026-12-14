@@ -1,0 +1,40 @@
+/* Append to src/styles.css. Only affects the custom login page. */
+body:has(.mm-login-card) {
+  min-height: 100svh;
+  background: radial-gradient(ellipse at top, #121e31, #060910 65%);
+  color: #eff4fc;
+  color-scheme: dark;
+}
+.mm-login-card, .mm-login-card * { box-sizing: border-box; }
+.mm-login-card {
+  width: min(100%, 510px);
+  margin-inline: auto;
+  overflow: hidden;
+  border: 1px solid #27364b;
+  border-radius: 24px;
+  background: #0c121d;
+  color: #eff4fc;
+  box-shadow: 0 24px 80px #0008;
+  font: 15px/1.5 system-ui, -apple-system, sans-serif;
+}
+.mm-login-card .mm-panel { padding: 0 clamp(18px, 6vw, 36px) clamp(18px, 5vw, 30px); }
+.mm-login-card .mm-title { margin: 0 0 14px; font-size: 28px; letter-spacing: -.035em; color: #eff4fc; }
+.mm-login-card #kc-form-login { display: grid; gap: 12px; }
+.mm-login-card label { color: #c7d3e4; font-size: 13px; }
+.mm-login-card #username, .mm-login-card #password {
+  width: 100%; min-width: 0; min-height: 44px; padding: 9px 13px;
+  border: 1px solid #304058; border-radius: 10px;
+  background: #070d17; color: #eff4fc; font-size: 16px;
+}
+.mm-login-card input::placeholder { color: #8898af; }
+.mm-login-card a { color: #a9cdff; }
+.mm-login-card #kc-login {
+  width: 100%; min-height: 44px; margin-top: 3px; border-radius: 10px;
+  border: 1px solid transparent; background: #a9cdff; color: #0b192e;
+  font: inherit; font-weight: 700; cursor: pointer;
+}
+.mm-login-card #kc-login:disabled, .mm-login-card #kc-login[aria-disabled="true"] {
+  background: #253b58; color: #e4efff; cursor: wait;
+}
+.mm-login-card :is(button, input, a):focus-visible { outline: 2px solid #a3ccff; outline-offset: 3px; }
+.mm-login-card .mm-status { min-height: 1.5em; margin: 7px 0; color: #b2c0d5; font-size: 13px; }

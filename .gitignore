@@ -5,6 +5,12 @@
 /tmp
 /out-tsc
 /bazel-out
+/build_keycloak
+/dist_keycloak
+.angular
+storybook-static/
+.env
+.env.*
 
 # Node
 /node_modules
